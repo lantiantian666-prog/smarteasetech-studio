@@ -30,7 +30,7 @@ const CATEGORY_CONFIG: Record<
   },
   prayer: {
     name: 'Prayer & Faith',
-    seoTitle: 'Private Prayer Journal & Scripture Guides',
+    seoTitle: 'Prayer & Scripture Guides',
     seoDescription:
       'Practical reflections on daily prayer lists, tracking answered prayers, Scripture matching, and protecting spiritual privacy offline.',
     headline: 'Prayer & Faith Guides',
@@ -39,7 +39,7 @@ const CATEGORY_CONFIG: Record<
   },
   invoice: {
     name: 'Business Utility',
-    seoTitle: 'Freelance Invoicing & Contractor Billing Guides',
+    seoTitle: 'Invoicing & Billing Guides',
     seoDescription:
       'Actionable guides on offline PDF invoicing, contractor estimates, sales tax handling, and local-first financial workflows for solo businesses.',
     headline: 'Freelance Invoicing & Billing Guides',
@@ -48,7 +48,7 @@ const CATEGORY_CONFIG: Record<
   },
   'habit-tracking': {
     name: 'Habit & Routine',
-    seoTitle: 'Habit Tracking, Momentum & Recovery Guides',
+    seoTitle: 'Habit Tracking & Routine Guides',
     seoDescription:
       'Evidence-informed guides on building lasting routines without streak anxiety, understanding behavioral load, and tracking habits privately.',
     headline: 'Habit & Routine Analytics Guides',

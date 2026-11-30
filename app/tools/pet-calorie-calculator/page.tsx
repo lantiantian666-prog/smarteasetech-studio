@@ -36,8 +36,7 @@ const FAQS = [
 
 export const metadata: Metadata = {
   title: {
-    absolute:
-      'Free Dog & Cat Calorie Calculator (RER & DER) | PawOptima Steward',
+    absolute: 'Dog & Cat Calorie Calculator (RER & DER) | PawOptima',
   },
   description:
     'Calculate your dog or cat’s daily maintenance calories (RER & DER) and 90/10 treat limit instantly using veterinary formulas. Free, private, no login required.',
@@ -48,7 +47,7 @@ export const metadata: Metadata = {
     type: 'website',
     url: PAGE_URL,
     siteName: 'SmartEaseTech Studio',
-    title: 'Free Dog & Cat Calorie Calculator (RER & DER) | PawOptima Steward',
+    title: 'Dog & Cat Calorie Calculator (RER & DER) | PawOptima',
     description:
       'Instant veterinary RER & DER calorie estimator for dogs and cats with 90/10 meal and treat breakdown.',
     images: [
@@ -62,7 +61,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Free Dog & Cat Calorie Calculator (RER & DER)',
+    title: 'Dog & Cat Calorie Calculator (RER & DER)',
     description:
       'Estimate daily maintenance calories and safe treat limits for dogs and cats using veterinary RER/DER formulas.',
     images: ['/og-image.png'],
